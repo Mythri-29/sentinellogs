@@ -1,0 +1,228 @@
+TimeCreated,EventID,Computer,Channel,SubjectUserName,TargetUserName,MemberName,IpAddress,LogonType,Status,NewProcessName,ParentProcessName,CommandLine,Message,DataOrigin
+03/14/2026 08:05:12 AM,4624,DC-LAB-01,Security,DC-LAB-01$,administrator,,192.168.56.5,2,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:05:12 AM,4672,DC-LAB-01,Security,administrator,,,,,,,,,SYNTHETIC: Special privileges assigned to new logon.,SYNTHETIC
+03/14/2026 08:05:25 AM,4624,WS-LAB-01,Security,WS-LAB-01$,adoe,,-,2,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:05:28 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,-,2,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:05:28 AM,4672,SRV-LAB-02,Security,svc_backup,,,,,,,,,SYNTHETIC: Special privileges assigned to new logon.,SYNTHETIC
+03/14/2026 08:07:57 AM,4624,WS-LAB-02,Security,WS-LAB-02$,bwong,,-,2,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:27:48 AM,4624,WS-LAB-03,Security,WS-LAB-03$,jsmith,,-,2,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:27:48 AM,4624,WS-LAB-04,Security,WS-LAB-04$,mpatel,,-,2,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:32:50 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:37:14 AM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 08:38:50 AM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 08:44:11 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:46:11 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 08:48:03 AM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 08:54:04 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:57:04 AM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 08:58:58 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 08:59:21 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:05:20 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 09:07:58 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:08:40 AM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\calc.exe,C:\Windows\explorer.exe,calc.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 09:10:55 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:14:21 AM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:15:30 AM,4720,DC-LAB-01,Security,administrator,tempuser01,,,,,,,,SYNTHETIC: A user account was created.,SYNTHETIC
+03/14/2026 09:18:08 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:22:08 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:22:26 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:24:06 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:24:16 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:25:36 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:26:06 AM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:28:02 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:31:55 AM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:31:58 AM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:32:17 AM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 09:35:04 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:36:58 AM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:38:16 AM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:48:03 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 09:52:52 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:55:26 AM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:55:36 AM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:56:04 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 09:56:44 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 09:57:21 AM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 10:01:10 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 10:06:02 AM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 10:15:44 AM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 10:20:43 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 10:21:44 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 10:21:52 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 10:24:43 AM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 10:26:13 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 10:31:23 AM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 10:32:39 AM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 10:37:10 AM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 10:40:12 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 10:42:10 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:42:19 AM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 10:42:25 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:42:40 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:42:55 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:43:10 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:43:25 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:43:40 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:43:55 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:44:10 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 10:45:12 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,203.0.113.45,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 10:48:01 AM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 10:51:23 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 10:53:41 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:00:23 AM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:01:13 AM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:04:08 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:05:12 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:06:22 AM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 11:07:06 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:11:57 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:12:08 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 11:12:41 AM,4625,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 11:13:59 AM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 11:24:45 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:25:19 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:25:41 AM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:29:08 AM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:29:19 AM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:30:12 AM,4732,DC-LAB-01,Security,administrator,Backup Operators,"CN=bwong,CN=Users,DC=lab,DC=local",,,,,,,SYNTHETIC: A member was added to a security-enabled local group.,SYNTHETIC
+03/14/2026 11:32:59 AM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\calc.exe,C:\Windows\explorer.exe,calc.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 11:33:45 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:38:01 AM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 11:40:57 AM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:41:06 AM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:43:35 AM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 11:47:56 AM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 11:50:02 AM,4732,DC-LAB-01,Security,administrator,Remote Desktop Users,"CN=adoe,CN=Users,DC=lab,DC=local",,,,,,,SYNTHETIC: A member was added to a security-enabled local group.,SYNTHETIC
+03/14/2026 11:53:45 AM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:54:45 AM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 11:56:20 AM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:04:05 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:05:41 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:08:25 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:08:29 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:12:25 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:14:24 PM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:16:05 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:18:41 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:18:54 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:18:56 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:20:05 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.77,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 12:20:41 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:20:45 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.77,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 12:21:25 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:21:25 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.77,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 12:22:05 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.77,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 12:22:45 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.77,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 12:23:22 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:23:25 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.77,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 12:23:50 PM,4740,DC-LAB-01,Security,DC-LAB-01$,mpatel,,,,,,,,SYNTHETIC: A user account was locked out.,SYNTHETIC
+03/14/2026 12:26:24 PM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:38:29 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:44:22 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:45:04 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 12:47:25 PM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:47:59 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:48:51 PM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:48:54 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 12:51:40 PM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 12:56:44 PM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 01:03:03 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:05:30 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,198.51.100.23,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:06:00 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,198.51.100.23,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:06:30 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,198.51.100.23,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:07:00 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,198.51.100.23,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:07:30 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,198.51.100.23,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:08:00 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,198.51.100.23,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:08:04 PM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 01:12:40 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:14:26 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:21:36 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:25:48 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 01:29:01 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 01:30:06 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:30:36 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 01:30:55 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 01:30:57 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:33:03 PM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 01:33:06 PM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 01:36:55 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 01:39:55 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 01:41:26 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 01:44:20 PM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 01:47:06 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 01:47:21 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 01:55:03 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:01:03 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 02:01:16 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:01:57 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 02:05:00 PM,4625,DC-LAB-01,Security,DC-LAB-01$,adoe,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:05:15 PM,4625,DC-LAB-01,Security,DC-LAB-01$,adoe,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:05:29 PM,4625,DC-LAB-01,Security,DC-LAB-01$,bwong,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:05:47 PM,4625,DC-LAB-01,Security,DC-LAB-01$,bwong,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:06:04 PM,4625,DC-LAB-01,Security,DC-LAB-01$,mpatel,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:06:19 PM,4625,DC-LAB-01,Security,DC-LAB-01$,mpatel,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:06:38 PM,4625,DC-LAB-01,Security,DC-LAB-01$,jsmith,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:06:54 PM,4625,DC-LAB-01,Security,DC-LAB-01$,jsmith,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:07:12 PM,4625,DC-LAB-01,Security,DC-LAB-01$,svc_backup,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:07:29 PM,4625,DC-LAB-01,Security,DC-LAB-01$,svc_backup,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:07:43 PM,4625,DC-LAB-01,Security,DC-LAB-01$,administrator,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:07:55 PM,4625,DC-LAB-01,Security,DC-LAB-01$,administrator,,203.0.113.99,3,0xC000006D,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 02:08:55 PM,4624,DC-LAB-01,Security,DC-LAB-01$,svc_backup,,203.0.113.99,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:08:56 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:10:12 PM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Windows\System32\calc.exe,C:\Windows\explorer.exe,calc.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 02:20:56 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 02:26:01 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:26:36 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:27:16 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 02:31:04 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:36:55 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,mpatel,,192.168.56.41,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 02:43:01 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 02:57:02 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 02:57:04 PM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:02:08 PM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 03:02:17 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 03:02:50 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:05:58 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:06:36 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:07:31 PM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 03:07:55 PM,4634,SRV-LAB-02,Security,,mpatel,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:11:44 PM,4688,WS-LAB-03,Security,jsmith,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 03:16:58 PM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:17:24 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:27:50 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:28:52 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:29:24 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:35:52 PM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:38:05 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,notepad.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 03:42:49 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:44:32 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:48:31 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,svc_backup,,192.168.56.60,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:50:49 PM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:53:02 PM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 03:53:46 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 03:55:46 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 03:59:51 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,adoe,,192.168.56.11,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 04:03:31 PM,4634,SRV-LAB-02,Security,,svc_backup,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 04:04:12 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 04:17:32 PM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 04:19:45 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,jsmith,,192.168.56.31,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 04:19:58 PM,4688,DC-LAB-01,Security,administrator,,,,,,C:\Windows\System32\net.exe,C:\Windows\System32\cmd.exe,net user svc_backup2 ExamplePass-NotReal1 /add,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 04:20:41 PM,4720,DC-LAB-01,Security,administrator,svc_backup2,,,,,,,,SYNTHETIC: A user account was created.,SYNTHETIC
+03/14/2026 04:22:15 PM,4732,DC-LAB-01,Security,administrator,Administrators,"CN=svc_backup2,CN=Users,DC=lab,DC=local",,,,,,,SYNTHETIC: A member was added to a security-enabled local group.,SYNTHETIC
+03/14/2026 04:27:32 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 04:29:45 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 04:29:57 PM,4624,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,,,,,SYNTHETIC: An account was successfully logged on.,SYNTHETIC
+03/14/2026 04:32:51 PM,4634,SRV-LAB-02,Security,,adoe,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 04:35:12 PM,4634,SRV-LAB-02,Security,,jsmith,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 04:38:54 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Windows\System32\taskhostw.exe,C:\Windows\System32\svchost.exe,taskhostw.exe,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 04:45:09 PM,4625,SRV-LAB-02,Security,SRV-LAB-02$,bwong,,192.168.56.21,3,0xC000006A,,,,SYNTHETIC: An account failed to log on.,SYNTHETIC
+03/14/2026 05:00:57 PM,4634,SRV-LAB-02,Security,,bwong,,,3,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 05:08:56 PM,4688,WS-LAB-01,Security,adoe,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 05:09:59 PM,4688,WS-LAB-02,Security,bwong,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 05:20:48 PM,4634,WS-LAB-04,Security,,mpatel,,,2,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 05:29:03 PM,4634,WS-LAB-02,Security,,bwong,,,2,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 05:29:15 PM,4688,WS-LAB-04,Security,mpatel,,,,,,C:\Program Files\Google\Chrome\Application\chrome.exe,C:\Windows\explorer.exe,chrome.exe --profile-directory=Default,SYNTHETIC: A new process has been created.,SYNTHETIC
+03/14/2026 05:31:03 PM,4634,SRV-LAB-02,Security,,svc_backup,,,2,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 05:40:50 PM,4634,WS-LAB-03,Security,,jsmith,,,2,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
+03/14/2026 05:45:36 PM,4634,WS-LAB-01,Security,,adoe,,,2,,,,,SYNTHETIC: An account was logged off.,SYNTHETIC
